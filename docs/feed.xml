@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="https://maeogc112.github.io/actividad21-2A/feed.xml" rel="self" type="application/atom+xml" /><link href="https://maeogc112.github.io/actividad21-2A/" rel="alternate" type="text/html" /><updated>2026-12-04T12:11:41+00:00</updated><id>https://maeogc112.github.io/actividad21-2A/feed.xml</id><title type="html">Blog Mateo</title><subtitle>Blog para actividad 2A IAW</subtitle><author><name>Mateo Gutiérrez</name></author><entry><title type="html">Mi primer contenedor Docker</title><link href="https://maeogc112.github.io/actividad21-2A/mi-primer-contenedor-docker" rel="alternate" type="text/html" title="Mi primer contenedor Docker" /><published>2026-10-15T19:00:00+00:00</published><updated>2026-10-15T19:00:00+00:00</updated><id>https://maeogc112.github.io/actividad21-2A/mi-primer-contenedor-docker</id><content type="html" xml:base="https://maeogc112.github.io/actividad21-2A/mi-primer-contenedor-docker"><![CDATA[<p><img src="/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" alt="page.imagen_alt" /></p>
+
+<p>Levantamos un servidor Nginx dentro de un contenedor en un solo comando.</p>
+
+<h2 id="arrancar-el-contenedor">Arrancar el contenedor</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>docker run <span class="nt">-d</span> <span class="nt">--name</span> web <span class="nt">-p</span> 8080:80 nginx
+curl <span class="nt">-I</span> http://localhost:8080
+</code></pre></div></div>
+
+<h2 id="cómo-funciona">Cómo funciona</h2>
+
+<p><img src="/actividad21-2A/assets/images/docker.png" alt="Foto de docker" /></p>]]></content><author><name>Mateo Gutiérrez</name></author><category term="contenedores" /><category term="docker" /><category term="nginx" /><summary type="html"><![CDATA[]]></summary><media:thumbnail xmlns:media="http://search.yahoo.com/mrss/" url="https://maeogc112.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" /><media:content medium="image" url="https://maeogc112.github.io/actividad21-2A/assets/images/posts/docker/portada-docker.jpg" xmlns:media="http://search.yahoo.com/mrss/" /></entry><entry><title type="html">Apache frente a Nginx</title><link href="https://maeogc112.github.io/actividad21-2A/apache-frente-a-nginx" rel="alternate" type="text/html" title="Apache frente a Nginx" /><published>2026-10-08T15:30:00+00:00</published><updated>2026-10-08T15:30:00+00:00</updated><id>https://maeogc112.github.io/actividad21-2A/apache-frente-a-nginx</id><content type="html" xml:base="https://maeogc112.github.io/actividad21-2A/apache-frente-a-nginx"><![CDATA[<p>Comparamos los dos servidores web más usados en Linux.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Característica</th>
+      <th>Apache</th>
+      <th>Nginx</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Modelo</td>
+      <td>Procesos / hilos (MPM)</td>
+      <td>Eventos, asíncrono</td>
+    </tr>
+    <tr>
+      <td>Configuración</td>
+      <td><code class="language-plaintext highlighter-rouge">.htaccess</code> por carpeta</td>
+      <td>Centralizada</td>
+    </tr>
+    <tr>
+      <td>Contenido estático</td>
+      <td>Bueno</td>
+      <td>Muy eficiente</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Si aún no tienes Apache instalado: sigue el 
+<!-- [post anterior](/actividad21-2A/instalar-apache-en-ubuntu) -->
+<a href="/actividad21-2A/actividad21-2A/instalar-apache-en-ubuntu">post anterior</a></p>]]></content><author><name>Mateo Gutiérrez</name></author><category term="servidores" /><category term="apache" /><category term="nginx" /><category term="comparativa" /><summary type="html"><![CDATA[Comparamos los dos servidores web más usados en Linux.]]></summary></entry><entry><title type="html">Instalar Apache en Ubuntu Server</title><link href="https://maeogc112.github.io/actividad21-2A/instalar-apache-en-ubuntu" rel="alternate" type="text/html" title="Instalar Apache en Ubuntu Server" /><published>2026-10-01T10:00:00+00:00</published><updated>2026-10-01T10:00:00+00:00</updated><id>https://maeogc112.github.io/actividad21-2A/instalar-apache-en-ubuntu</id><content type="html" xml:base="https://maeogc112.github.io/actividad21-2A/instalar-apache-en-ubuntu"><![CDATA[<p>En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto
+80.</p>
+
+<h2 id="instalación">Instalación</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nb">sudo </span>apt update
+<span class="nb">sudo </span>apt <span class="nb">install </span>apache2
+<span class="nb">sudo </span>systemctl <span class="nb">enable</span> <span class="nt">--now</span> apache2
+</code></pre></div></div>
+
+<h2 id="comprobación">Comprobación</h2>
+
+<div class="language-bash highlighter-rouge"><div class="highlight"><pre class="highlight"><code>systemctl status apache2
+curl <span class="nt">-I</span> http://localhost
+</code></pre></div></div>
+
+<p>Si todo va bien, el navegador mostrará la página <em>It works!</em>
+(insertar imágenes apache-it-works.png, apache-logo.png).</p>]]></content><author><name>Mateo Gutiérrez</name></author><category term="servidores" /><category term="apache" /><category term="ubuntu" /><category term="http" /><summary type="html"><![CDATA[En esta práctica instalamos el servidor web Apache y comprobamos que responde en el puerto 80.]]></summary></entry></feed>
