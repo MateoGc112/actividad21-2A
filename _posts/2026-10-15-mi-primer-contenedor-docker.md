@@ -21,4 +21,4 @@ curl -I http://localhost:8080
 
 ## Cómo funciona
 
-![Foto de docker]({{ "/assets/images/docker.png" | relative_url }})
+![Foto de docker]({{ "/assets/img/docker.png" | relative_url }})
