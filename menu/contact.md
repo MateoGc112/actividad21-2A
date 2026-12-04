@@ -1,6 +1,7 @@
 ---
 layout: page
-title: Contacto
-permalink: /contacto/
+title: Contact
+permalink: /contact
 ---
-Escríbeme a: mgutierrezc16@educantabria.es
+
+contáctame en: mgutierrezc16@educantabria.es

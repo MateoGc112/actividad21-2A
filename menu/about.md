@@ -1,7 +1,8 @@
 ---
 layout: page
-title: Acerca de
-permalink: /about/
+title: Hola
+permalink: /about
 ---
 
-Soy Mateo, estudiante de ASIR. Este blog nace como actividad 21-2A.
+# Bienvenido!
+Soy Mateo y este blog corresponde a una tarea. Soy estudiante de 2º de ASIR
